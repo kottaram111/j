@@ -1,0 +1,20 @@
+Linux : 
+nmcli radio wifi in
+sudo systemctl restart NetworkManager
+sudo systemctl enable NetworkManager
+
+PASS : eecet@1
+
+Windows : 
+Press Win + R, type ncpa.cpl, press Enter
+In Network Connections
+Right-click Wi-Fi → click Enable
+
+
+
+OR 
+
+Press Win + X → Device Manager
+Expand Network adapters
+Find your wireless adapter (e.g., Intel / Realtek)
+Right-click → Enable device (if disabled)
